@@ -1,59 +1,54 @@
-# RubenDummyApi
+# Consumo de API REST con Angular (DummyJSON)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.3.
+Aplicación web desarrollada en Angular que consume la API REST pública DummyJSON para mostrar información de productos, recetas y publicaciones.
 
-## Development server
+Este proyecto ha sido realizado con fines formativos para practicar el consumo de APIs REST mediante HttpClient, el uso de servicios y la organización de una aplicación Angular en componentes reutilizables.
 
-To start a local development server, run:
+## Tecnologías utilizadas
 
-```bash
-ng serve
-```
+- Angular
+- TypeScript
+- HTML y CSS
+- HttpClient
+- API pública DummyJSON
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Funcionalidades
 
-## Code scaffolding
+- Obtención de datos desde una API externa
+- Visualización de productos
+- Visualización de recetas
+- Visualización de publicaciones (posts)
+- Uso de servicios para la gestión de datos
+- Componentes reutilizables
+- Estructura básica de aplicación Angular
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Instalación y ejecución
 
-```bash
-ng generate component component-name
-```
+1. Clonar el repositorio:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+   git clone https://github.com/unoCualquieraDec/Consumo-de-API-REST-con-Angular-DummyJSON-.git
 
-```bash
-ng generate --help
-```
+2. Acceder a la carpeta del proyecto:
 
-## Building
+   cd Consumo-de-API-REST-con-Angular-DummyJSON-
 
-To build the project run:
+3. Instalar dependencias:
 
-```bash
-ng build
-```
+   npm install
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+4. Ejecutar la aplicación:
 
-## Running unit tests
+   ng serve
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+5. Abrir en el navegador:
 
-```bash
-ng test
-```
+   http://localhost:4200/
 
-## Running end-to-end tests
+## Objetivo del proyecto
 
-For end-to-end (e2e) testing, run:
+El objetivo principal es practicar el desarrollo front-end con Angular y el consumo de servicios REST, aplicando una arquitectura basada en componentes y servicios.
 
-```bash
-ng e2e
-```
+## Autor
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Rubén López
+Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
