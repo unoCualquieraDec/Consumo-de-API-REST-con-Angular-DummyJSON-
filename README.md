@@ -50,5 +50,5 @@ El objetivo principal es practicar el desarrollo front-end con Angular y el cons
 
 ## Autor
 
-Rubén López
+Rubén
 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
