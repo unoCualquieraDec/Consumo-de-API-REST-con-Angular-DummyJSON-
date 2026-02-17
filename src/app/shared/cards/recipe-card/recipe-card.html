@@ -1,0 +1,13 @@
+<article class="border rounded-xl p-6 shadow-sm">
+    <img [src]="recipe.image" class="w-full h-40 object-cover rounded-lg mb-4" alt="" />
+
+    <h3 class="font-semibold text-lg mb-2">{{ recipe.name }}</h3>
+
+    <p class="text-xs text-gray-500 mb-2">
+        {{ recipe.cuisine }} · {{ recipe.difficulty }}
+    </p>
+
+    <p class="text-sm text-gray-700">
+        Prep: {{ recipe.prepTimeMinutes }} min · Cook: {{ recipe.cookTimeMinutes }} min
+    </p>
+</article>

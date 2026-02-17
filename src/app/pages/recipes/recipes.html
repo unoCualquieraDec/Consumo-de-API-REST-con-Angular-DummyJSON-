@@ -1,0 +1,9 @@
+<div class="w-full flex justify-start mb-10">
+    <div class="px-10 py-3 font-semibold">
+        RECETAS DE RUBEN
+    </div>
+</div>
+
+<section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <app-recipe-card *ngFor="let r of recipes" [recipe]="r"></app-recipe-card>
+</section>
